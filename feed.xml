@@ -6,7 +6,13 @@
     <link>https://yurileonardos.github.io/meu-podcast-diario</link>
     <language>pt-br</language>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/640px-Flag_of_Brazil.svg.png"/>
-
+    <item>
+      <title>Resumo 04/12</title>
+      <description>Edição Completa para Yuri.</description>
+      <enclosure url="https://yurileonardos.github.io/meu-podcast-diario/podcast_20261204.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://yurileonardos.github.io/meu-podcast-diario/podcast_20261204.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 14:57:48 -0300</pubDate>
+    </item>
     <item>
       <title>Resumo 03/12</title>
       <description>Edição Completa para Yuri (Fontes Novas).</description>
@@ -14,6 +20,5 @@
       <guid isPermaLink="true">https://yurileonardos.github.io/meu-podcast-diario/podcast_20261203.mp3</guid>
       <pubDate>Thu, 03 Dec 2026 09:05:15 -0300</pubDate>
     </item>
-    
   </channel>
 </rss>
