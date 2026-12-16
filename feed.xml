@@ -7,6 +7,13 @@
     <language>pt-br</language>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/640px-Flag_of_Brazil.svg.png"/>
     <item>
+      <title>Resumo 16/12</title>
+      <description>Edição Completa para Yuri.</description>
+      <enclosure url="https://yurileonardos.github.io/meu-podcast-diario/podcast_20261216.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://yurileonardos.github.io/meu-podcast-diario/podcast_20261216.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 01:44:06 -0300</pubDate>
+    </item>
+    <item>
       <title>Resumo 15/12</title>
       <description>Edição Completa para Yuri.</description>
       <enclosure url="https://yurileonardos.github.io/meu-podcast-diario/podcast_20261215.mp3" type="audio/mpeg" />
